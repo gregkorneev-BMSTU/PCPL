@@ -29,6 +29,7 @@
 </tr>
 </table>
 
+[Проект](https://github.com/gregkorneev/metagraph-project.git)
 ---
 
 # 👨‍💻 Автор
