@@ -5,6 +5,7 @@
 | № | Ссылка |
 |---|--------|
 | 1 | [Открыть](https://github.com/gregkorneev-BMSTU/PCPL_RK-1.git) |
+| 2 | [Открыть](https://github.com/gregkorneev-BMSTU/PCPL_RK-2.git) |
 
 
 </table>
